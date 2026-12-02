@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "청약홈(applyhome.co.kr) 입주자모집공고",
-    "collectedAt": "2026-12-01",
+    "collectedAt": "2026-12-02",
     "count": 29,
     "scope": "전국 17개 시도 · APT 분양정보 + APT 잔여세대(무순위·임의공급·불법행위재공급) + 오피스텔·민간임대",
     "unverified": [
@@ -10,346 +10,6 @@
     "unit": "금액 단위: 만 원"
   },
   "listings": [
-    {
-      "id": "ah2026910301",
-      "pblancNo": "2026910301",
-      "name": "이천 서희스타힐스 SKY (조합원 취소분)",
-      "region": "경기",
-      "regionGroup": "경기",
-      "district": "이천시 안흥동",
-      "address": "경기도 이천시 안흥동 279-1번지 일원",
-      "supplyType": "무순위",
-      "housingRequirement": "무주택 전용",
-      "requiredDeposit": 0,
-      "depositNote": "예치금 요건 없음 — 무순위 신청",
-      "residenceRequirement": "수도권",
-      "eligibleRegions": [
-        "서울",
-        "경기",
-        "인천"
-      ],
-      "priorityRegions": [],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": null,
-      "priceMax": null,
-      "priceRange": null,
-      "units": 3,
-      "applyStart": "2026-12-01",
-      "applyEnd": "2026-12-01",
-      "applyDates": "2026-12-01 ~ 2026-12-01",
-      "announceDate": "2026-11-23",
-      "winnersDate": "2026-12-04",
-      "contractStart": "2026-12-08",
-      "moveIn": "2029.01",
-      "types": [],
-      "builder": "안흥동 지역주택조합",
-      "tel": "",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910301&pblancNo=2026910301&atchmnflSeqNo=2022069&atchmnflSn=2",
-      "category": "remndr",
-      "houseManageNo": "2026910301",
-      "houseSecd": "04",
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910301&pblancNo=2026910301",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=04&ty=10",
-      "applyPath": "APT 무순위",
-      "source": "청약홈 · 이천 서희스타힐스 SKY (조합원 취소분)(2026910301)",
-      "verified": true,
-      "evidence": {
-        "residence": "수도권(서울·경기·인천)에 거주하는 무주택세대구성원",
-        "housing_alt": "■ 본 주택은 무순위(사후) 입주자모집공고일 현재 수도권(서울·경기·인천)에 거주하는 무주택세대구성원을 대상으로 공급합니다(외국인 청약불가)"
-      },
-      "ruleNote": "재당첨제한 전매제한 거주의무기간 분양가상한제 없음 최초 당첨자발표일(2026.07.09.)로부터 6개월 없음 미적용",
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026910302",
-      "pblancNo": "2026910302",
-      "name": "한화포레나 영흥숲(4차)",
-      "region": "경기",
-      "regionGroup": "경기",
-      "district": "수원시 영통구 원천동",
-      "address": "경기도 수원시 영통구 원천동 333-1번지 일원",
-      "supplyType": "무순위",
-      "housingRequirement": "무주택 전용",
-      "requiredDeposit": 0,
-      "depositNote": "예치금 요건 없음 — 무순위 신청",
-      "residenceRequirement": "해당지역",
-      "eligibleRegions": [
-        "경기"
-      ],
-      "priorityRegions": [],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": null,
-      "priceMax": null,
-      "priceRange": null,
-      "units": 2,
-      "applyStart": "2026-12-01",
-      "applyEnd": "2026-12-01",
-      "applyDates": "2026-12-01 ~ 2026-12-01",
-      "announceDate": "2026-11-23",
-      "winnersDate": "2026-12-04",
-      "contractStart": "2026-12-11",
-      "moveIn": "2026.12",
-      "types": [],
-      "builder": "(주)한화",
-      "tel": "",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910302&pblancNo=2026910302&atchmnflSeqNo=2022219&atchmnflSn=3",
-      "category": "remndr",
-      "houseManageNo": "2026910302",
-      "houseSecd": "04",
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910302&pblancNo=2026910302",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=04&ty=10",
-      "applyPath": "APT 무순위",
-      "source": "청약홈 · 한화포레나 영흥숲(4차)(2026910302)",
-      "verified": true,
-      "evidence": {
-        "residence": "경기도에 거주하는 무주택세대구성원",
-        "housing_alt": "■ 본 주택은 무순위(사후) 입주자모집공고일 현재 경기도에 거주하는 무주택세대구성원을 대상으로 공급합니다(외국인 청약불가)"
-      },
-      "ruleNote": "재당첨제한 전매제한 거주의무기간 분양가상한제 10년 최초 당첨자발표일(2021.09.08.)로부터 3년간 적용되어 현재 전매제한 기간 도과 없음 미적용",
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026910311",
-      "pblancNo": "2026910311",
-      "name": "향남역 그로브 스위첸",
-      "region": "경기",
-      "regionGroup": "경기",
-      "district": "화성특례시 만세구 향남읍 하길리",
-      "address": "경기도 화성특례시 만세구 향남읍 하길리 404-2번지 일원",
-      "supplyType": "무순위",
-      "housingRequirement": "무주택 전용",
-      "requiredDeposit": 0,
-      "depositNote": "예치금 요건 없음 — 무순위 신청",
-      "residenceRequirement": "전국",
-      "eligibleRegions": [
-        "서울",
-        "경기",
-        "인천",
-        "부산",
-        "대구",
-        "광주",
-        "대전",
-        "울산",
-        "세종",
-        "강원",
-        "충북",
-        "충남",
-        "전북",
-        "전남",
-        "경북",
-        "경남",
-        "제주"
-      ],
-      "priorityRegions": [],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": null,
-      "priceMax": null,
-      "priceRange": null,
-      "units": 2,
-      "applyStart": "2026-12-01",
-      "applyEnd": "2026-12-01",
-      "applyDates": "2026-12-01 ~ 2026-12-01",
-      "announceDate": "2026-11-26",
-      "winnersDate": "2026-12-04",
-      "contractStart": "2026-12-11",
-      "moveIn": "2029.06",
-      "types": [],
-      "builder": "대신자산신탁 주식회사",
-      "tel": "",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910311&pblancNo=2026910311&atchmnflSeqNo=2031992&atchmnflSn=6",
-      "category": "remndr",
-      "houseManageNo": "2026910311",
-      "houseSecd": "04",
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910311&pblancNo=2026910311",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=04&ty=10",
-      "applyPath": "APT 무순위",
-      "source": "청약홈 · 향남역 그로브 스위첸(2026910311)",
-      "verified": true,
-      "evidence": {
-        "residence": "전국에 거주하는 무주택세대구성원인 성년자"
-      },
-      "ruleNote": "재당첨제한 전매제한 거주의무기간 분양가상한제 없음 최초 당첨자 발표일(2026년 10월 20일)로부터 6개월 없음 미적용",
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026850058",
-      "pblancNo": "2026850058",
-      "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
-      "region": "부산",
-      "regionGroup": "부산·울산·경남",
-      "district": "강서구 범방동",
-      "address": "부산광역시 강서구 범방동 2008번지",
-      "supplyType": "민간임대",
-      "housingRequirement": "무관",
-      "requiredDeposit": 0,
-      "depositNote": "예치금 요건 없음 — 민간임대 신청",
-      "residenceRequirement": "전국",
-      "eligibleRegions": [
-        "서울",
-        "경기",
-        "인천",
-        "부산",
-        "대구",
-        "광주",
-        "대전",
-        "울산",
-        "세종",
-        "강원",
-        "충북",
-        "충남",
-        "전북",
-        "전남",
-        "경북",
-        "경남",
-        "제주"
-      ],
-      "priorityRegions": [],
-      "householderOnly": null,
-      "priceLabel": "임대보증금",
-      "priceMin": 19380,
-      "priceMax": 19522,
-      "priceRange": "1억 9,380만 ~ 1억 9,522만",
-      "units": 78,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-01",
-      "applyDates": "2026-11-30 ~ 2026-12-01",
-      "announceDate": "2026-11-23",
-      "winnersDate": "2026-12-04",
-      "contractStart": "2026-12-07",
-      "moveIn": "2027.12",
-      "types": [
-        {
-          "label": "59A-1",
-          "price": 19380
-        },
-        {
-          "label": "59B-1",
-          "price": 19522
-        }
-      ],
-      "builder": "대방건설 주식회사",
-      "tel": "☎ 1688-9005",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026850058&pblancNo=2026850058&atchmnflSeqNo=2027434&atchmnflSn=1",
-      "category": "other",
-      "houseManageNo": "2026850058",
-      "houseSecd": "03",
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850058&pblancNo=2026850058&houseSecd=03",
-      "applyUrl": "https://www.applyhome.co.kr/ap/apc/reqst/selectSubscrtReqstPRMainView.do",
-      "applyPath": "공공지원 민간임대 청약신청",
-      "source": "청약홈 · 부경경마공원역 대방 디에트르 더리버(AP1BL)(2026850058)",
-      "verified": true,
-      "evidence": {
-        "housing": "- 1 - 해당 주택은 민간임대주택에 관한 특별법 시행규칙 제 조의에 의거 일반공급분에 한하여 14 7 “ 「 」 유주택자 청약 및 계약이 가능합니다 ”",
-        "residence": "임차인 모집공고일 현재 만 19세 이상 대한민국 국적을 가진 자 — 거주지 제한 없음"
-      },
-      "ruleNote": null,
-      "extraRequirements": [],
-      "incomeAsset": {
-        "status": "기준 없음",
-        "applies": "전체",
-        "generalNote": "공고문에 “청약통장 가입여부, 소득 및 자산보유액 등에 관계없이 청약 신청 가능”이라고 명시되어 있습니다.",
-        "source": "임차인모집공고문 '청약자격'",
-        "asset": null,
-        "rows": [],
-        "columns": null,
-        "incomeLabel": null,
-        "checkedAt": "2026-11-26",
-        "curated": true
-      }
-    },
-    {
-      "id": "ah2026950099",
-      "pblancNo": "2026950099",
-      "name": "더샵 퍼스트월드",
-      "region": "서울",
-      "regionGroup": "서울",
-      "district": "중랑구 상봉동",
-      "address": "서울특별시 중랑구 상봉동 83-1번지 일대",
-      "supplyType": "오피스텔",
-      "housingRequirement": "무관",
-      "requiredDeposit": 0,
-      "depositNote": "예치금 요건 없음 — 오피스텔 신청",
-      "residenceRequirement": "전국",
-      "eligibleRegions": [
-        "서울",
-        "경기",
-        "인천",
-        "부산",
-        "대구",
-        "광주",
-        "대전",
-        "울산",
-        "세종",
-        "강원",
-        "충북",
-        "충남",
-        "전북",
-        "전남",
-        "경북",
-        "경남",
-        "제주"
-      ],
-      "priorityRegions": [],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 98040,
-      "priceMax": 111130,
-      "priceRange": "9억 8,040만 ~ 11억 1,130만",
-      "units": 308,
-      "applyStart": "2026-12-01",
-      "applyEnd": "2026-12-01",
-      "applyDates": "2026-12-01 ~ 2026-12-01",
-      "announceDate": "2026-11-26",
-      "winnersDate": "2026-12-04",
-      "contractStart": "2026-12-05",
-      "moveIn": "2029.08",
-      "types": [
-        {
-          "label": "84OA",
-          "price": 98040
-        },
-        {
-          "label": "84OC",
-          "price": 111130
-        },
-        {
-          "label": "84OD",
-          "price": 107430
-        },
-        {
-          "label": "84OB",
-          "price": 105650
-        },
-        {
-          "label": "84OE",
-          "price": 104210
-        }
-      ],
-      "builder": "우리자산신탁 주식회사",
-      "tel": "☎ 1599-9996",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950099&pblancNo=2026950099&atchmnflSeqNo=2038048&atchmnflSn=4",
-      "category": "other",
-      "houseManageNo": "2026950099",
-      "houseSecd": "02",
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950099&pblancNo=2026950099&houseSecd=02",
-      "applyUrl": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
-      "applyPath": "오피스텔·생활숙박시설 청약신청",
-      "source": "청약홈 · 더샵 퍼스트월드(2026950099)",
-      "verified": true,
-      "evidence": {
-        "residence": ") 현재 대한민국에 거주하는 만19세 이상인 자[국내에 거주하고 있는 재외동포(재외국민, 외국국적 동포) 및 외국인 포함] 또는 법인의 경우 신청 가능합 니다 → 거주지·청약통장 제한 없음",
-        "housing": ") 현재 대한민국에 거주하는 만19세 이상인 자[국내에 거주하고 있는 재외동포(재외국민, 외국국적 동포) 및 외국인 포함] 또는 법인의 경우 신청 가능합 니다 → 청약통장·주택 수 요건 없음"
-      },
-      "ruleNote": null,
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
     {
       "id": "ah2026000585",
       "pblancNo": "2026000585",
@@ -2288,6 +1948,297 @@
       "incomeAsset": null
     },
     {
+      "id": "ah2026930049",
+      "pblancNo": "2026930049",
+      "name": "e편한세상 시흥장현 퍼스트베뉴",
+      "region": "경기",
+      "regionGroup": "경기",
+      "district": "시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+      "address": "경기도 시흥시 장현천로155(시흥장현 공공주택지구 B-10블록)",
+      "supplyType": "불법행위재공급",
+      "housingRequirement": "무주택 전용",
+      "requiredDeposit": 0,
+      "depositNote": "예치금 요건 없음 — 불법행위재공급 신청",
+      "residenceRequirement": "해당지역",
+      "eligibleRegions": [
+        "경기"
+      ],
+      "priorityRegions": [],
+      "householderOnly": null,
+      "priceLabel": "분양가",
+      "priceMin": null,
+      "priceMax": null,
+      "priceRange": null,
+      "units": 1,
+      "applyStart": "2026-12-07",
+      "applyEnd": "2026-12-07",
+      "applyDates": "2026-12-07 ~ 2026-12-07",
+      "announceDate": "2026-12-02",
+      "winnersDate": "2026-12-10",
+      "contractStart": "2027-01-19",
+      "moveIn": null,
+      "types": [],
+      "builder": "시흥도시공사",
+      "tel": "",
+      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930049&pblancNo=2026930049&atchmnflSeqNo=2028126&atchmnflSn=3",
+      "category": "remndr",
+      "houseManageNo": "2026930049",
+      "houseSecd": "06",
+      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049",
+      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=06&ty=20",
+      "applyPath": "APT 불법행위 재공급",
+      "source": "청약홈 · e편한세상 시흥장현 퍼스트베뉴(2026930049)",
+      "verified": true,
+      "evidence": {
+        "residence": "해당 주택건설지역인 경기도 시흥시에 거주하는 무주택세대구성원이면서 아래 조건(①~⑤)을 모두 갖춘 분 ① 생애최초로 주택을 구입하는 무"
+      },
+      "ruleNote": null,
+      "extraRequirements": [],
+      "incomeAsset": {
+        "status": "확인",
+        "applies": null,
+        "generalNote": null,
+        "source": "입주자모집공고문 PDF 자동 추출",
+        "asset": {
+          "realEstate": 215500,
+          "car": 45420,
+          "unit": "천원"
+        },
+        "rows": [],
+        "levels": [
+          {
+            "pct": 90,
+            "amounts": [
+              6780387,
+              7921982,
+              8394287,
+              8915637,
+              9436987,
+              9958337
+            ]
+          },
+          {
+            "pct": 100,
+            "amounts": [
+              7533763,
+              8802202,
+              9326985,
+              9906263,
+              10485541,
+              11064819
+            ]
+          },
+          {
+            "pct": 110,
+            "amounts": [
+              8287139,
+              9682422,
+              10259684,
+              10896889,
+              11534095,
+              12171301
+            ]
+          },
+          {
+            "pct": 120,
+            "amounts": [
+              9040516,
+              10562642,
+              11192382,
+              11887516,
+              12582649,
+              13277783
+            ]
+          },
+          {
+            "pct": 130,
+            "amounts": [
+              9793892,
+              11442863,
+              12125081,
+              12878142,
+              13631203,
+              14384265
+            ]
+          },
+          {
+            "pct": 140,
+            "amounts": [
+              10547268,
+              12323083,
+              13057779,
+              13868768,
+              14679757,
+              15490747
+            ]
+          },
+          {
+            "pct": 150,
+            "amounts": [
+              11300645,
+              13203303,
+              13990478,
+              14859395,
+              15728312,
+              16597229
+            ]
+          },
+          {
+            "pct": 160,
+            "amounts": [
+              12054021,
+              14083523,
+              14923176,
+              15850021,
+              16776866,
+              17703710
+            ]
+          },
+          {
+            "pct": 170,
+            "amounts": [
+              12807397,
+              14963743,
+              15855875,
+              16840647,
+              17825420,
+              18810192
+            ]
+          },
+          {
+            "pct": 210,
+            "amounts": [
+              15820902,
+              18484624,
+              19586669,
+              20803152,
+              22019636,
+              23236120
+            ]
+          },
+          {
+            "pct": 220,
+            "amounts": [
+              16574279,
+              19364844,
+              20519367,
+              21793779,
+              23068190,
+              24342602
+            ]
+          }
+        ],
+        "columns": null,
+        "incomeLabel": "전년도 도시근로자 가구당 월평균소득",
+        "checkedAt": null,
+        "curated": false
+      }
+    },
+    {
+      "id": "ah2026910312",
+      "pblancNo": "2026910312",
+      "name": "아크메르 동탄 95",
+      "region": "경기",
+      "regionGroup": "경기",
+      "district": "화성특례시 동탄구 반송동",
+      "address": "경기도 화성특례시 동탄구 반송동 95번지[동탄(1) M1-1-2블록]",
+      "supplyType": "무순위",
+      "housingRequirement": "무주택 전용",
+      "requiredDeposit": 0,
+      "depositNote": "예치금 요건 없음 — 무순위 신청",
+      "residenceRequirement": "수도권",
+      "eligibleRegions": [
+        "서울",
+        "경기",
+        "인천"
+      ],
+      "priorityRegions": [],
+      "householderOnly": null,
+      "priceLabel": "분양가",
+      "priceMin": null,
+      "priceMax": null,
+      "priceRange": null,
+      "units": 182,
+      "applyStart": "2026-12-07",
+      "applyEnd": "2026-12-07",
+      "applyDates": "2026-12-07 ~ 2026-12-07",
+      "announceDate": "2026-12-02",
+      "winnersDate": "2026-12-10",
+      "contractStart": "2026-12-12",
+      "moveIn": "2032.01",
+      "types": [],
+      "builder": "케이비부동산신탁(주)",
+      "tel": "",
+      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910312&pblancNo=2026910312&atchmnflSeqNo=2039045&atchmnflSn=2",
+      "category": "remndr",
+      "houseManageNo": "2026910312",
+      "houseSecd": "04",
+      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312",
+      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=04&ty=10",
+      "applyPath": "APT 무순위",
+      "source": "청약홈 · 아크메르 동탄 95(2026910312)",
+      "verified": true,
+      "evidence": {
+        "residence": "수도권에 거주하는 무주택세대구성원",
+        "housing_alt": "■ 본 주택은 무순위(사후) 입주자모집공고일 현재 수도권에 거주하는 무주택세대구성원을 대상으로 공급합니다"
+      },
+      "ruleNote": "재당첨제한 전매제한 거주의무기간 분양가상한제 10년 최초 당첨자 발표일(2026.11.03.)로부터 3년 (단, 소유권이전등기를 완료한 경우 소유권이전등기를 완료한 때까지) 없음 미적용",
+      "extraRequirements": [],
+      "incomeAsset": null
+    },
+    {
+      "id": "ah2026910313",
+      "pblancNo": "2026910313",
+      "name": "아크메르 동탄 99",
+      "region": "경기",
+      "regionGroup": "경기",
+      "district": "화성특례시 동탄구 반송동",
+      "address": "경기도 화성특례시 동탄구 반송동 99번지[동탄(1) M1-2-2블록]",
+      "supplyType": "무순위",
+      "housingRequirement": "무주택 전용",
+      "requiredDeposit": 0,
+      "depositNote": "예치금 요건 없음 — 무순위 신청",
+      "residenceRequirement": "수도권",
+      "eligibleRegions": [
+        "서울",
+        "경기",
+        "인천"
+      ],
+      "priorityRegions": [],
+      "householderOnly": null,
+      "priceLabel": "분양가",
+      "priceMin": null,
+      "priceMax": null,
+      "priceRange": null,
+      "units": 371,
+      "applyStart": "2026-12-07",
+      "applyEnd": "2026-12-07",
+      "applyDates": "2026-12-07 ~ 2026-12-07",
+      "announceDate": "2026-12-02",
+      "winnersDate": "2026-12-10",
+      "contractStart": "2026-12-12",
+      "moveIn": "2032.01",
+      "types": [],
+      "builder": "케이비부동산신탁(주)",
+      "tel": "",
+      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910313&pblancNo=2026910313&atchmnflSeqNo=2039044&atchmnflSn=1",
+      "category": "remndr",
+      "houseManageNo": "2026910313",
+      "houseSecd": "04",
+      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313",
+      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=04&ty=10",
+      "applyPath": "APT 무순위",
+      "source": "청약홈 · 아크메르 동탄 99(2026910313)",
+      "verified": true,
+      "evidence": {
+        "residence": "수도권에 거주하는 무주택세대구성원",
+        "housing_alt": "■ 본 주택은 무순위(사후) 입주자모집공고일 현재 수도권에 거주하는 무주택세대구성원을 대상으로 공급합니다"
+      },
+      "ruleNote": "재당첨제한 전매제한 거주의무기간 분양가상한제 10년 최초 당첨자 발표일(2026.11.04.)로부터 3년 (단, 소유권이전등기를 완료한 경우 소유권이전등기를 완료한 때까지) 없음 미적용",
+      "extraRequirements": [],
+      "incomeAsset": null
+    },
+    {
       "id": "ah2026950089",
       "pblancNo": "2026950089",
       "name": "청라 아크원 푸르지오",
@@ -2383,6 +2334,58 @@
         "housing": ") 현재 대한민국에 거주하는 만19세 이상인 자[국내에 거주하고 있는 재외동포(재외국민, 외국국적 동포) 및 외국인 포함] 또는 법인 → 청약통장·주택 수 요건 없음"
       },
       "ruleNote": null,
+      "extraRequirements": [],
+      "incomeAsset": null
+    },
+    {
+      "id": "ah2026910308",
+      "pblancNo": "2026910308",
+      "name": "화성 향남 롯데캐슬 시그니처",
+      "region": "경기",
+      "regionGroup": "경기",
+      "district": "화성시 만세구 향남읍 상신리 산 13-13",
+      "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
+      "supplyType": "무순위",
+      "housingRequirement": "무주택 전용",
+      "requiredDeposit": 0,
+      "depositNote": "예치금 요건 없음 — 무순위 신청",
+      "residenceRequirement": "수도권",
+      "eligibleRegions": [
+        "서울",
+        "경기",
+        "인천"
+      ],
+      "priorityRegions": [],
+      "householderOnly": null,
+      "priceLabel": "분양가",
+      "priceMin": null,
+      "priceMax": null,
+      "priceRange": null,
+      "units": 37,
+      "applyStart": "2026-12-08",
+      "applyEnd": "2026-12-08",
+      "applyDates": "2026-12-08 ~ 2026-12-08",
+      "announceDate": "2026-12-02",
+      "winnersDate": "2026-12-11",
+      "contractStart": "2026-12-12",
+      "moveIn": "2029.12",
+      "types": [],
+      "builder": "신영부동산신탁 주식회사",
+      "tel": "",
+      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910308&pblancNo=2026910308&atchmnflSeqNo=2043097&atchmnflSn=1",
+      "category": "remndr",
+      "houseManageNo": "2026910308",
+      "houseSecd": "04",
+      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308",
+      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=04&ty=10",
+      "applyPath": "APT 무순위",
+      "source": "청약홈 · 화성 향남 롯데캐슬 시그니처(2026910308)",
+      "verified": true,
+      "evidence": {
+        "residence": "수도권경기도 ( ) ( ▌ ·서울인천 · 에 거주하는 무주택세대구성원을 대상으로 공급합니다 외국인 청약불가 )",
+        "housing_alt": "본 주택은 무순위사후입주자모집공고일 현재 수도권경기도 ( ) ( ▌ ·서울인천 · 에 거주하는 무주택세대구성원을 대상으로 공급합니다 외국인 청약불가 )"
+      },
+      "ruleNote": "재당첨제한 전매제한 거주의무기간 분양가상한제 없음 최초 당첨자발표일(2026.11.10.)로부터 개월 6 없음 미적용",
       "extraRequirements": [],
       "incomeAsset": null
     },
@@ -3195,6 +3198,79 @@
       "evidence": {
         "housing": "단지 주요정보 표 '비규제지역' + 가점제·추첨제 병행 — 1순위에 무주택 제한 없음",
         "residence": "입주자모집공고일 현재 경기도 용인시에 거주하거나 전국에 거주하는"
+      },
+      "ruleNote": null,
+      "extraRequirements": [
+        "추첨 물량의 75%는 무주택 우선"
+      ],
+      "incomeAsset": null
+    },
+    {
+      "id": "ah2026000618",
+      "pblancNo": "2026000618",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "region": "경기",
+      "regionGroup": "경기",
+      "district": "의왕시 삼동",
+      "address": "경기도 의왕시 삼동 244-1번지 일원",
+      "supplyType": "민영 1순위",
+      "housingRequirement": "무주택 전용",
+      "requiredDeposit": 200,
+      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
+      "residenceRequirement": "수도권",
+      "eligibleRegions": [
+        "서울",
+        "경기",
+        "인천"
+      ],
+      "priorityRegions": [
+        "경기"
+      ],
+      "householderOnly": null,
+      "priceLabel": "분양가",
+      "priceMin": 55700,
+      "priceMax": 96200,
+      "priceRange": "5억 5,700만 ~ 9억 6,200만",
+      "units": 16,
+      "applyStart": "2026-12-14",
+      "applyEnd": "2026-12-17",
+      "applyDates": "2026-12-14 ~ 2026-12-17",
+      "announceDate": "2026-12-02",
+      "winnersDate": "2026-12-23",
+      "contractStart": "2027-01-04",
+      "moveIn": "2029.06",
+      "types": [
+        {
+          "label": "49",
+          "price": 55700
+        },
+        {
+          "label": "59A",
+          "price": 73500
+        },
+        {
+          "label": "74",
+          "price": 86200
+        },
+        {
+          "label": "84A",
+          "price": 96200
+        }
+      ],
+      "builder": "한신공영(주)",
+      "tel": "☎ 1566-0879",
+      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000618&pblancNo=2026000618&atchmnflSeqNo=2042118&atchmnflSn=3",
+      "category": "apt",
+      "houseManageNo": "2026000618",
+      "houseSecd": null,
+      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618",
+      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
+      "applyPath": "APT 1순위·2순위",
+      "source": "청약홈 · 의왕역 한신더휴(조합원 취소분)(2026000618)",
+      "verified": true,
+      "evidence": {
+        "housing": "규제지역(투기과열지구) — 1순위는 무주택세대구성원",
+        "residence": "지역 : 해당지역 거주자(의왕시 2년 이상 계속 거주자) → 기타지역 거주자[의왕시 2년 미만 거주자 및 수도권(서울특별시, 인천광역시, 경기도) 거주자] 2단계 일반공급 (20%) 세대의 월평균소득이 전년도 도시근로자"
       },
       "ruleNote": null,
       "extraRequirements": [
