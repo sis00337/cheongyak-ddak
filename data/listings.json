@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "청약홈(applyhome.co.kr) 입주자모집공고",
-    "collectedAt": "2026-12-02",
-    "count": 29,
+    "collectedAt": "2026-12-03",
+    "count": 21,
     "scope": "전국 17개 시도 · APT 분양정보 + APT 잔여세대(무순위·임의공급·불법행위재공급) + 오피스텔·민간임대",
     "unverified": [
       "ah2026000611"
@@ -10,1794 +10,6 @@
     "unit": "금액 단위: 만 원"
   },
   "listings": [
-    {
-      "id": "ah2026000585",
-      "pblancNo": "2026000585",
-      "name": "고양 한신더휴 퍼스트원",
-      "region": "경기",
-      "regionGroup": "경기",
-      "district": "고양시 덕양구 행신동",
-      "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
-      "supplyType": "민영 1순위",
-      "housingRequirement": "1주택 가능",
-      "requiredDeposit": 200,
-      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "수도권",
-      "eligibleRegions": [
-        "서울",
-        "경기",
-        "인천"
-      ],
-      "priorityRegions": [
-        "경기"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 64472,
-      "priceMax": 84579,
-      "priceRange": "6억 4,472만 ~ 8억 4,579만",
-      "units": 102,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-19",
-      "winnersDate": "2026-12-09",
-      "contractStart": "2026-12-21",
-      "moveIn": "2029.05",
-      "types": [
-        {
-          "label": "59",
-          "price": 64472
-        },
-        {
-          "label": "71",
-          "price": 72944
-        },
-        {
-          "label": "84",
-          "price": 84579
-        }
-      ],
-      "builder": "한신공영 주식회사",
-      "tel": "☎ 02-3159-3428",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000585&pblancNo=2026000585&atchmnflSeqNo=2021027&atchmnflSn=5",
-      "category": "apt",
-      "houseManageNo": "2026000585",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 고양 한신더휴 퍼스트원(2026000585)",
-      "verified": true,
-      "evidence": {
-        "housing": "단지 주요정보 표 '비규제지역' + 가점제·추첨제 병행 — 1순위에 무주택 제한 없음",
-        "residence": "입주자모집공고일 현재 경기도 고양시에 거주하거나 수도권경기도서울특별시인천광역시에 거주하는"
-      },
-      "ruleNote": null,
-      "extraRequirements": [
-        "추첨 물량의 75%는 무주택 우선"
-      ],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026000591",
-      "pblancNo": "2026000591",
-      "name": "소사 휴먼빌",
-      "region": "경기",
-      "regionGroup": "경기",
-      "district": "부천시 소사구 소사본동",
-      "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
-      "supplyType": "민영 1순위",
-      "housingRequirement": "1주택 가능",
-      "requiredDeposit": 200,
-      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "수도권",
-      "eligibleRegions": [
-        "서울",
-        "경기",
-        "인천"
-      ],
-      "priorityRegions": [
-        "경기"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 49355,
-      "priceMax": 78847,
-      "priceRange": "4억 9,355만 ~ 7억 8,847만",
-      "units": 45,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-20",
-      "winnersDate": "2026-12-08",
-      "contractStart": "2026-12-21",
-      "moveIn": "2028.05",
-      "types": [
-        {
-          "label": "59A",
-          "price": 55932
-        },
-        {
-          "label": "59B",
-          "price": 54986
-        },
-        {
-          "label": "59C",
-          "price": 55051
-        },
-        {
-          "label": "59D",
-          "price": 49355
-        },
-        {
-          "label": "84A",
-          "price": 78256
-        },
-        {
-          "label": "84B",
-          "price": 78307
-        },
-        {
-          "label": "84C",
-          "price": 78847
-        }
-      ],
-      "builder": "일신건영(주)",
-      "tel": "☎ 032-675-0022",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000591&pblancNo=2026000591&atchmnflSeqNo=2027261&atchmnflSn=5",
-      "category": "apt",
-      "houseManageNo": "2026000591",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 소사 휴먼빌(2026000591)",
-      "verified": true,
-      "evidence": {
-        "housing": "1순위 추첨 단계에 '무주택세대구성원과 1주택을 소유한 세대에 속한 분' 포함 → 1주택자 응모 가능",
-        "residence": "지역 : 해당지역 거주자(부천시 거주자) → 기타지역 거주자(경기도, 서울특별시, 인천광역시 거주자) 비고"
-      },
-      "ruleNote": null,
-      "extraRequirements": [
-        "추첨 물량의 75%는 무주택 우선"
-      ],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026000575",
-      "pblancNo": "2026000575",
-      "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
-      "region": "경기",
-      "regionGroup": "경기",
-      "district": "남양주시 진건읍 진관리",
-      "address": "경기도 남양주시 진건읍 진관리 일원 남양주 왕숙 공공주택지구 A-17BL",
-      "supplyType": "공공분양",
-      "housingRequirement": "무주택 전용",
-      "requiredDeposit": 200,
-      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "수도권",
-      "eligibleRegions": [
-        "서울",
-        "경기",
-        "인천"
-      ],
-      "priorityRegions": [
-        "경기"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 59919,
-      "priceMax": 60750,
-      "priceRange": "5억 9,919만 ~ 6억 750만",
-      "units": 379,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-19",
-      "winnersDate": "2026-12-08",
-      "contractStart": "2027-02-15",
-      "moveIn": "2029.07",
-      "types": [
-        {
-          "label": "59A",
-          "price": 60750
-        },
-        {
-          "label": "59B",
-          "price": 60496
-        },
-        {
-          "label": "59C",
-          "price": 59919
-        }
-      ],
-      "builder": "한신공영(주),쌍용건설(주),(주)대승글로벌,(주)고덕종합건설,(주)지아이",
-      "tel": "☎ 1833-6650",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000575&pblancNo=2026000575&atchmnflSeqNo=2027378&atchmnflSn=2",
-      "category": "apt",
-      "houseManageNo": "2026000575",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000575&pblancNo=2026000575",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택(2026000575)",
-      "verified": true,
-      "evidence": {
-        "housing": "서울특별시, 인천광역시) 지역에 거주(주민등록표등본 기준)하는 성년자인 무주택세대구성원에게 1세대 1주택 기준으로 공급(1세대 2인 이상이 청약하여 한 곳이라도",
-        "residence": "입주자모집공고일(2026.11.19.) 현재 수도권(경기도, 서울특별시, 인천광역시)에 거주하는"
-      },
-      "ruleNote": null,
-      "extraRequirements": [
-        "소득·자산 기준 있음"
-      ],
-      "incomeAsset": {
-        "status": "확인",
-        "applies": "다자녀·신혼부부·생애최초·노부모부양·신생아 특별공급 및 일반공급",
-        "generalNote": "일반공급에도 소득·자산 기준이 적용됩니다.",
-        "source": "입주자모집공고문 <표2> 자산보유기준 · <표4> 소득기준",
-        "asset": {
-          "realEstate": 215500,
-          "car": 45420,
-          "unit": "천원",
-          "relaxedForBirth": {
-            "realEstate1Child": 237050,
-            "realEstate2Child": 258600,
-            "car1Child": 49960,
-            "car2Child": 54510
-          }
-        },
-        "rows": [
-          {
-            "group": "일반공급",
-            "label": "신생아 우선공급(50%)",
-            "pct": 100,
-            "dualPct": 140,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ]
-          },
-          {
-            "group": "일반공급",
-            "label": "우선공급 1순위자(30%)",
-            "pct": 100,
-            "dualPct": 140,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ]
-          },
-          {
-            "group": "일반공급",
-            "label": "추첨공급(20%)",
-            "pct": 100,
-            "dualPct": 200,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "다자녀",
-            "label": "우선공급(90%)",
-            "pct": 120,
-            "dualPct": 130,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ]
-          },
-          {
-            "group": "다자녀",
-            "label": "추첨공급(10%)",
-            "pct": 120,
-            "dualPct": 200,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "노부모부양",
-            "label": "우선공급(90%)",
-            "pct": 120,
-            "dualPct": 130,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ]
-          },
-          {
-            "group": "노부모부양",
-            "label": "추첨공급(10%)",
-            "pct": 120,
-            "dualPct": 200,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "일반공급(20%)",
-            "pct": 130,
-            "dualPct": 140,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "추첨공급(10%)",
-            "pct": 130,
-            "dualPct": 200,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "일반공급(20%)",
-            "pct": 130,
-            "dualPct": 140,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "추첨공급(10%)",
-            "pct": 130,
-            "dualPct": 200,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "일반공급(20%)",
-            "pct": 140,
-            "dualPct": 150,
-            "amounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ],
-            "dualAmounts": [
-              11300645,
-              13203303,
-              13990478,
-              14859395,
-              15728312,
-              16597229
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "추첨공급(10%)",
-            "pct": 140,
-            "dualPct": 200,
-            "amounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          }
-        ],
-        "columns": [
-          "3인 이하",
-          "4인",
-          "5인",
-          "6인",
-          "7인",
-          "8인"
-        ],
-        "incomeLabel": "전년도 도시근로자 가구당 월평균소득",
-        "checkedAt": "2026-11-26",
-        "curated": true
-      }
-    },
-    {
-      "id": "ah2026940267",
-      "pblancNo": "2026940267",
-      "name": "달서자이 제니크",
-      "region": "대구",
-      "regionGroup": "대구·경북",
-      "district": "달서구 본리동",
-      "address": "대구광역시 달서구 본리동 661-9번지 일원",
-      "supplyType": "임의공급",
-      "housingRequirement": "무관",
-      "requiredDeposit": 0,
-      "depositNote": "예치금 요건 없음 — 임의공급 신청",
-      "residenceRequirement": "전국",
-      "eligibleRegions": [
-        "서울",
-        "경기",
-        "인천",
-        "부산",
-        "대구",
-        "광주",
-        "대전",
-        "울산",
-        "세종",
-        "강원",
-        "충북",
-        "충남",
-        "전북",
-        "전남",
-        "경북",
-        "경남",
-        "제주"
-      ],
-      "priorityRegions": [],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 59730,
-      "priceMax": 59730,
-      "priceRange": "5억 9,730만 ~ 5억 9,730만",
-      "units": 10,
-      "applyStart": "2026-12-02",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-12-02 ~ 2026-12-02",
-      "announceDate": "2026-11-30",
-      "winnersDate": "2026-12-07",
-      "contractStart": "2026-12-08",
-      "moveIn": "2027.02",
-      "types": [
-        {
-          "label": "84B",
-          "price": 59730
-        }
-      ],
-      "builder": "교보자산신탁(주)",
-      "tel": "",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940267&pblancNo=2026940267&atchmnflSeqNo=2035994&atchmnflSn=3",
-      "category": "remndr",
-      "houseManageNo": "2026940267",
-      "houseSecd": "11",
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940267&pblancNo=2026940267",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=11&ty=10",
-      "applyPath": "APT 임의공급",
-      "source": "청약홈 · 달서자이 제니크(2026940267)",
-      "verified": true,
-      "evidence": {
-        "residence": "청약통장 가입여부와 무관하게 신청가능 → 거주지·청약통장 제한 없음",
-        "housing": "청약통장 가입여부와 무관하게 신청가능 → 청약통장·주택 수 요건 없음"
-      },
-      "ruleNote": null,
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026000510",
-      "pblancNo": "2026000510",
-      "name": "연산역 수자인 센트리오",
-      "region": "부산",
-      "regionGroup": "부산·울산·경남",
-      "district": "연제구 연산동",
-      "address": "부산광역시 연제구 연산동 580-4번지 일원",
-      "supplyType": "민영 1순위",
-      "housingRequirement": "1주택 가능",
-      "requiredDeposit": 300,
-      "depositNote": "서울·부산 기준 — 85㎡ 이하 1순위 300만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "해당지역",
-      "eligibleRegions": [
-        "부산",
-        "울산",
-        "경남"
-      ],
-      "priorityRegions": [
-        "부산"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 65357,
-      "priceMax": 91562,
-      "priceRange": "6억 5,357만 ~ 9억 1,562만",
-      "units": 139,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-20",
-      "winnersDate": "2026-12-08",
-      "contractStart": "2026-12-21",
-      "moveIn": "2029.12",
-      "types": [
-        {
-          "label": "59A",
-          "price": 65357
-        },
-        {
-          "label": "59B",
-          "price": 65487
-        },
-        {
-          "label": "74",
-          "price": 85940
-        },
-        {
-          "label": "84B",
-          "price": 91562
-        }
-      ],
-      "builder": "주식회사 비에스한양",
-      "tel": "☎ 051-852-0335",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000510&pblancNo=2026000510&atchmnflSeqNo=2028139&atchmnflSn=4",
-      "category": "apt",
-      "houseManageNo": "2026000510",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000510&pblancNo=2026000510",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 연산역 수자인 센트리오(2026000510)",
-      "verified": true,
-      "evidence": {
-        "housing": "1순위 추첨 단계에 '무주택세대구성원과 1주택을 소유한 세대에 속한 분' 포함 → 1주택자 응모 가능",
-        "residence": "지역 : 해당지역 거주자(부산광역시 1년 이상 계속 거주자) → 기타지역 거주자(부산광역시 1년 미만 거주자 및 울산광역시, 경상남도 거주자) ②배점 배점항목 총배점 배점기준 비고 기준 점수 계 100 미성년 자녀수(1)"
-      },
-      "ruleNote": null,
-      "extraRequirements": [
-        "추첨 물량의 75%는 무주택 우선"
-      ],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026930047",
-      "pblancNo": "2026930047",
-      "name": "청량리 롯데캐슬 하이루체",
-      "region": "서울",
-      "regionGroup": "서울",
-      "district": "동대문구 청량리동",
-      "address": "서울특별시 동대문구 청량리동 199번지 일원",
-      "supplyType": "불법행위재공급",
-      "housingRequirement": "무주택 전용",
-      "requiredDeposit": 0,
-      "depositNote": "예치금 요건 없음 — 불법행위재공급 신청",
-      "residenceRequirement": "해당지역",
-      "eligibleRegions": [
-        "서울"
-      ],
-      "priorityRegions": [],
-      "householderOnly": true,
-      "priceLabel": "분양가",
-      "priceMin": null,
-      "priceMax": null,
-      "priceRange": null,
-      "units": 1,
-      "applyStart": "2026-12-02",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-12-02 ~ 2026-12-02",
-      "announceDate": "2026-11-26",
-      "winnersDate": "2026-12-07",
-      "contractStart": "2026-12-10",
-      "moveIn": null,
-      "types": [],
-      "builder": "청량리제7구역주택재개발정비사업조합",
-      "tel": "",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930047&pblancNo=2026930047&atchmnflSeqNo=2027014&atchmnflSn=3",
-      "category": "remndr",
-      "houseManageNo": "2026930047",
-      "houseSecd": "06",
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930047&pblancNo=2026930047",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=06&ty=20",
-      "applyPath": "APT 불법행위 재공급",
-      "source": "청약홈 · 청량리 롯데캐슬 하이루체(2026930047)",
-      "verified": true,
-      "evidence": {
-        "housing": "해당 주택건설지역인 서울특별시에 거주하는 무주택세대주",
-        "residence": "서울특별시에 거주하는 무주택세대주(무주택세대의 세대주) 당첨자 선정방법 ■ 경쟁이 있는 경우 추첨의 방법으로 입"
-      },
-      "ruleNote": null,
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026000590",
-      "pblancNo": "2026000590",
-      "name": "두산위브 시그니처 광양",
-      "region": "전남",
-      "regionGroup": "광주·전라",
-      "district": "전남광주통합특별시 광양시 중동 1294,",
-      "address": "전남광주통합특별시 광양시 중동 1294, 1294-1번지",
-      "supplyType": "민영 1순위",
-      "housingRequirement": "1주택 가능",
-      "requiredDeposit": 200,
-      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "해당지역",
-      "eligibleRegions": [
-        "광주",
-        "전남"
-      ],
-      "priorityRegions": [
-        "전남"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 32580,
-      "priceMax": 57990,
-      "priceRange": "3억 2,580만 ~ 5억 7,990만",
-      "units": 120,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-20",
-      "winnersDate": "2026-12-08",
-      "contractStart": "2026-12-21",
-      "moveIn": "2028.08",
-      "types": [
-        {
-          "label": "66A",
-          "price": 32580
-        },
-        {
-          "label": "66B",
-          "price": 33240
-        },
-        {
-          "label": "84A",
-          "price": 41880
-        },
-        {
-          "label": "84B",
-          "price": 42290
-        },
-        {
-          "label": "84C",
-          "price": 41280
-        },
-        {
-          "label": "84D",
-          "price": 41810
-        },
-        {
-          "label": "110A",
-          "price": 57990
-        },
-        {
-          "label": "110B",
-          "price": 57990
-        }
-      ],
-      "builder": "두산건설 주식회사",
-      "tel": "☎ 061-791-2691",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000590&pblancNo=2026000590&atchmnflSeqNo=2016073&atchmnflSn=3",
-      "category": "apt",
-      "houseManageNo": "2026000590",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000590&pblancNo=2026000590",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 두산위브 시그니처 광양(2026000590)",
-      "verified": true,
-      "evidence": {
-        "housing": "단지 주요정보 표 '비규제지역' + 가점제·추첨제 병행 — 1순위에 무주택 제한 없음",
-        "residence": "지역 : 해당지역 거주자(광양시 6개월 이상 계속 거주자) → 기타지역 거주자(광양시 6개월 미만 거주자 및 기존 전라남도 및 기존 광주광역시 거주자) ② 배점 : 다자녀가구 특별공급 우선순위 배점 기준표(다자녀가구 특별"
-      },
-      "ruleNote": null,
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026000598",
-      "pblancNo": "2026000598",
-      "name": "고창 데시앙 2블록(공공분양)",
-      "region": "전북",
-      "regionGroup": "광주·전라",
-      "district": "고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "supplyType": "공공분양",
-      "housingRequirement": "무주택 전용",
-      "requiredDeposit": 200,
-      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "해당지역",
-      "eligibleRegions": [
-        "전북"
-      ],
-      "priorityRegions": [
-        "전북"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 42440,
-      "priceMax": 42620,
-      "priceRange": "4억 2,440만 ~ 4억 2,620만",
-      "units": 180,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-20",
-      "winnersDate": "2026-12-08",
-      "contractStart": "2027-02-15",
-      "moveIn": "2030.02",
-      "types": [
-        {
-          "label": "84A",
-          "price": 42440
-        },
-        {
-          "label": "84B",
-          "price": 42450
-        },
-        {
-          "label": "84C",
-          "price": 42620
-        }
-      ],
-      "builder": "(주)태영건설",
-      "tel": "☎ 063-562-8881",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000598&pblancNo=2026000598&atchmnflSeqNo=2027349&atchmnflSn=3",
-      "category": "apt",
-      "houseManageNo": "2026000598",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000598&pblancNo=2026000598",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 고창 데시앙 2블록(공공분양)(2026000598)",
-      "verified": true,
-      "evidence": {
-        "housing": "내용 공급기준 ■ 「주택공급에 관한 규칙」 제55조에 따라 특별공급은 무주택세대구성원에게 한 차례에 한정하여 1세대 1주택 기준으로 공급합니다",
-        "residence": "현재 주민등록표등본상 전북특별자치도에 거주하는"
-      },
-      "ruleNote": null,
-      "extraRequirements": [
-        "소득·자산 기준 있음"
-      ],
-      "incomeAsset": {
-        "status": "확인",
-        "applies": "다자녀·노부모부양·생애최초·신혼부부·신생아 특별공급",
-        "generalNote": "일반공급은 소득·자산 기준이 없습니다(특별공급만 적용).",
-        "source": "입주자모집공고문 <표2> 자산보유기준 · <표4> 소득기준",
-        "asset": {
-          "realEstate": 215500,
-          "car": 45420,
-          "unit": "천원",
-          "relaxedForBirth": {
-            "realEstate1Child": 237050,
-            "realEstate2Child": 258600,
-            "car1Child": 49960,
-            "car2Child": 54510
-          }
-        },
-        "rows": [
-          {
-            "group": "다자녀",
-            "label": "우선공급(90%)",
-            "pct": 120,
-            "dualPct": 130,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ]
-          },
-          {
-            "group": "다자녀",
-            "label": "추첨공급(10%)",
-            "pct": 120,
-            "dualPct": 200,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "노부모부양",
-            "label": "우선공급(90%)",
-            "pct": 120,
-            "dualPct": 130,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ]
-          },
-          {
-            "group": "노부모부양",
-            "label": "추첨공급(10%)",
-            "pct": 120,
-            "dualPct": 200,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "일반공급(20%)",
-            "pct": 130,
-            "dualPct": 140,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "추첨공급(10%)",
-            "pct": 130,
-            "dualPct": 200,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "일반공급(20%)",
-            "pct": 130,
-            "dualPct": 140,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "추첨공급(10%)",
-            "pct": 130,
-            "dualPct": 200,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "일반공급(20%)",
-            "pct": 140,
-            "dualPct": 150,
-            "amounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ],
-            "dualAmounts": [
-              11300645,
-              13203303,
-              13990478,
-              14859395,
-              15728312,
-              16597229
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "추첨공급(10%)",
-            "pct": 140,
-            "dualPct": 200,
-            "amounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          }
-        ],
-        "columns": [
-          "3인 이하",
-          "4인",
-          "5인",
-          "6인",
-          "7인",
-          "8인"
-        ],
-        "incomeLabel": "전년도 도시근로자 가구당 월평균소득",
-        "checkedAt": "2026-11-26",
-        "curated": true
-      }
-    },
-    {
-      "id": "ah2026000596",
-      "pblancNo": "2026000596",
-      "name": "고창 데시앙 2블록(민영)",
-      "region": "전북",
-      "regionGroup": "광주·전라",
-      "district": "고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL2",
-      "supplyType": "민영 1순위",
-      "housingRequirement": "1주택 가능",
-      "requiredDeposit": 200,
-      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "해당지역",
-      "eligibleRegions": [
-        "전북"
-      ],
-      "priorityRegions": [
-        "전북"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 55870,
-      "priceMax": 67060,
-      "priceRange": "5억 5,870만 ~ 6억 7,060만",
-      "units": 177,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-20",
-      "winnersDate": "2026-12-08",
-      "contractStart": "2027-02-15",
-      "moveIn": "2030.02",
-      "types": [
-        {
-          "label": "104A",
-          "price": 56170
-        },
-        {
-          "label": "104B",
-          "price": 55870
-        },
-        {
-          "label": "125A",
-          "price": 67060
-        }
-      ],
-      "builder": "(주)태영건설",
-      "tel": "☎ 063-562-8881",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000596&pblancNo=2026000596&atchmnflSeqNo=2027352&atchmnflSn=3",
-      "category": "apt",
-      "houseManageNo": "2026000596",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000596&pblancNo=2026000596",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 고창 데시앙 2블록(민영)(2026000596)",
-      "verified": true,
-      "evidence": {
-        "housing": "단지 주요정보 표 '비규제지역' + 가점제·추첨제 병행 — 1순위에 무주택 제한 없음",
-        "residence": "지역 : 해당지역 거주자(고창군 거주자) → 기타지역 거주자(전북특별자치도 거주자)"
-      },
-      "ruleNote": null,
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
-    {
-      "id": "ah2026000597",
-      "pblancNo": "2026000597",
-      "name": "고창 데시앙 3블록(공공분양)",
-      "region": "전북",
-      "regionGroup": "광주·전라",
-      "district": "고창군 덕산지구 도시개발구역 내 공동주택 BL3",
-      "address": "전북특별자치도 고창군 덕산지구 도시개발구역 내 공동주택 BL3",
-      "supplyType": "공공분양",
-      "housingRequirement": "무주택 전용",
-      "requiredDeposit": 200,
-      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "해당지역",
-      "eligibleRegions": [
-        "전북"
-      ],
-      "priorityRegions": [
-        "전북"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 42910,
-      "priceMax": 43030,
-      "priceRange": "4억 2,910만 ~ 4억 3,030만",
-      "units": 531,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-20",
-      "winnersDate": "2026-12-08",
-      "contractStart": "2027-02-15",
-      "moveIn": "2030.02",
-      "types": [
-        {
-          "label": "84A",
-          "price": 42940
-        },
-        {
-          "label": "84B",
-          "price": 43030
-        },
-        {
-          "label": "84C",
-          "price": 42910
-        },
-        {
-          "label": "84D",
-          "price": 43010
-        }
-      ],
-      "builder": "(주)태영건설",
-      "tel": "☎ 063-562-8881",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000597&pblancNo=2026000597&atchmnflSeqNo=2028178&atchmnflSn=4",
-      "category": "apt",
-      "houseManageNo": "2026000597",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000597&pblancNo=2026000597",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 고창 데시앙 3블록(공공분양)(2026000597)",
-      "verified": true,
-      "evidence": {
-        "housing": "내용 공급기준 ■ 「주택공급에 관한 규칙」 제55조에 따라 특별공급은 무주택세대구성원에게 한 차례에 한정하여 1세대 1주택 기준으로 공급합니다",
-        "residence": "현재 주민등록표등본상 전북특별자치도에 거주하는"
-      },
-      "ruleNote": null,
-      "extraRequirements": [
-        "소득·자산 기준 있음"
-      ],
-      "incomeAsset": {
-        "status": "확인",
-        "applies": "다자녀·노부모부양·생애최초·신혼부부·신생아 특별공급",
-        "generalNote": "일반공급은 소득·자산 기준이 없습니다(특별공급만 적용).",
-        "source": "입주자모집공고문 <표2> 자산보유기준 · <표4> 소득기준",
-        "asset": {
-          "realEstate": 215500,
-          "car": 45420,
-          "unit": "천원",
-          "relaxedForBirth": {
-            "realEstate1Child": 237050,
-            "realEstate2Child": 258600,
-            "car1Child": 49960,
-            "car2Child": 54510
-          }
-        },
-        "rows": [
-          {
-            "group": "다자녀",
-            "label": "우선공급(90%)",
-            "pct": 120,
-            "dualPct": 130,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ]
-          },
-          {
-            "group": "다자녀",
-            "label": "추첨공급(10%)",
-            "pct": 120,
-            "dualPct": 200,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "노부모부양",
-            "label": "우선공급(90%)",
-            "pct": 120,
-            "dualPct": 130,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ]
-          },
-          {
-            "group": "노부모부양",
-            "label": "추첨공급(10%)",
-            "pct": 120,
-            "dualPct": 200,
-            "amounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "일반공급(20%)",
-            "pct": 130,
-            "dualPct": 140,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ]
-          },
-          {
-            "group": "생애최초",
-            "label": "추첨공급(10%)",
-            "pct": 130,
-            "dualPct": 200,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "일반공급(20%)",
-            "pct": 130,
-            "dualPct": 140,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ]
-          },
-          {
-            "group": "신혼부부",
-            "label": "추첨공급(10%)",
-            "pct": 130,
-            "dualPct": 200,
-            "amounts": [
-              9793892,
-              11442863,
-              12125081,
-              12878142,
-              13631203,
-              14384265
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "우선공급(70%)",
-            "pct": 100,
-            "dualPct": 120,
-            "amounts": [
-              7533763,
-              8802202,
-              9326985,
-              9906263,
-              10485541,
-              11064819
-            ],
-            "dualAmounts": [
-              9040516,
-              10562642,
-              11192382,
-              11887516,
-              12582649,
-              13277783
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "일반공급(20%)",
-            "pct": 140,
-            "dualPct": 150,
-            "amounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ],
-            "dualAmounts": [
-              11300645,
-              13203303,
-              13990478,
-              14859395,
-              15728312,
-              16597229
-            ]
-          },
-          {
-            "group": "신생아",
-            "label": "추첨공급(10%)",
-            "pct": 140,
-            "dualPct": 200,
-            "amounts": [
-              10547268,
-              12323083,
-              13057779,
-              13868768,
-              14679757,
-              15490747
-            ],
-            "dualAmounts": [
-              15067526,
-              17604404,
-              18653970,
-              19812526,
-              20971082,
-              22129638
-            ]
-          }
-        ],
-        "columns": [
-          "3인 이하",
-          "4인",
-          "5인",
-          "6인",
-          "7인",
-          "8인"
-        ],
-        "incomeLabel": "전년도 도시근로자 가구당 월평균소득",
-        "checkedAt": "2026-11-26",
-        "curated": true
-      }
-    },
-    {
-      "id": "ah2026000521",
-      "pblancNo": "2026000521",
-      "name": "더샵 천안라크원",
-      "region": "충남",
-      "regionGroup": "대전·세종·충청",
-      "district": "천안시 서북구 부대동",
-      "address": "충청남도 천안시 서북구 부대동 354번지 일원",
-      "supplyType": "민영 1순위",
-      "housingRequirement": "1주택 가능",
-      "requiredDeposit": 200,
-      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
-      "residenceRequirement": "해당지역",
-      "eligibleRegions": [
-        "대전",
-        "세종",
-        "충남"
-      ],
-      "priorityRegions": [
-        "충남"
-      ],
-      "householderOnly": null,
-      "priceLabel": "분양가",
-      "priceMin": 66180,
-      "priceMax": 93560,
-      "priceRange": "6억 6,180만 ~ 9억 3,560만",
-      "units": 1032,
-      "applyStart": "2026-11-30",
-      "applyEnd": "2026-12-02",
-      "applyDates": "2026-11-30 ~ 2026-12-02",
-      "announceDate": "2026-11-19",
-      "winnersDate": "2026-12-09",
-      "contractStart": "2026-12-20",
-      "moveIn": "2030.02",
-      "types": [
-        {
-          "label": "84A",
-          "price": 67870
-        },
-        {
-          "label": "84B",
-          "price": 66180
-        },
-        {
-          "label": "102",
-          "price": 80690
-        },
-        {
-          "label": "118",
-          "price": 93560
-        }
-      ],
-      "builder": "(주)포스코이앤씨",
-      "tel": "☎ 1600-6833",
-      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000521&pblancNo=2026000521&atchmnflSeqNo=2028167&atchmnflSn=2",
-      "category": "apt",
-      "houseManageNo": "2026000521",
-      "houseSecd": null,
-      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000521&pblancNo=2026000521",
-      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
-      "applyPath": "APT 1순위·2순위",
-      "source": "청약홈 · 더샵 천안라크원(2026000521)",
-      "verified": true,
-      "evidence": {
-        "housing": "단지 주요정보 표 '비규제지역' + 가점제·추첨제 병행 — 1순위에 무주택 제한 없음",
-        "residence": "입주자모집공고일 현재 ■ 천안시에 거주하거나 충청남도대전광역시세종특별자치시에 거주하는"
-      },
-      "ruleNote": null,
-      "extraRequirements": [],
-      "incomeAsset": null
-    },
     {
       "id": "ah2026940266",
       "pblancNo": "2026940266",
@@ -3119,6 +1331,81 @@
       }
     },
     {
+      "id": "ah2026950101",
+      "pblancNo": "2026950101",
+      "name": "에르노 플레이스 위례",
+      "region": "경기",
+      "regionGroup": "경기",
+      "district": "성남시 수정구 복정1 공공주택지구 업무1-2BL(복정동 195, 196,",
+      "address": "경기도 성남시 수정구 복정1 공공주택지구 업무1-2BL(복정동 195, 196, 197번지 일원)",
+      "supplyType": "오피스텔",
+      "housingRequirement": "무관",
+      "requiredDeposit": 0,
+      "depositNote": "예치금 요건 없음 — 오피스텔 신청",
+      "residenceRequirement": "전국",
+      "eligibleRegions": [
+        "서울",
+        "경기",
+        "인천",
+        "부산",
+        "대구",
+        "광주",
+        "대전",
+        "울산",
+        "세종",
+        "강원",
+        "충북",
+        "충남",
+        "전북",
+        "전남",
+        "경북",
+        "경남",
+        "제주"
+      ],
+      "priorityRegions": [],
+      "householderOnly": null,
+      "priceLabel": "분양가",
+      "priceMin": 132200,
+      "priceMax": 132500,
+      "priceRange": "13억 2,200만 ~ 13억 2,500만",
+      "units": 142,
+      "applyStart": "2026-12-09",
+      "applyEnd": "2026-12-10",
+      "applyDates": "2026-12-09 ~ 2026-12-10",
+      "announceDate": "2026-12-03",
+      "winnersDate": "2026-12-15",
+      "contractStart": "2026-12-16",
+      "moveIn": "2030.01",
+      "types": [
+        {
+          "label": "84OA",
+          "price": 132200
+        },
+        {
+          "label": "84OB",
+          "price": 132500
+        }
+      ],
+      "builder": "주식회사 리원개발",
+      "tel": "☎ 1555-3600",
+      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950101&pblancNo=2026950101&atchmnflSeqNo=2042235&atchmnflSn=3",
+      "category": "other",
+      "houseManageNo": "2026950101",
+      "houseSecd": "02",
+      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950101&pblancNo=2026950101&houseSecd=02",
+      "applyUrl": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
+      "applyPath": "오피스텔·생활숙박시설 청약신청",
+      "source": "청약홈 · 에르노 플레이스 위례(2026950101)",
+      "verified": true,
+      "evidence": {
+        "residence": ") 현재 대한민국에 거주하는 만19세 이상인 자[국내에 거주하고 있는 재외동포(재외국민, 외국국적 동포) 및 외국인 포함] 또는 법인 → 거주지·청약통장 제한 없음",
+        "housing": ") 현재 대한민국에 거주하는 만19세 이상인 자[국내에 거주하고 있는 재외동포(재외국민, 외국국적 동포) 및 외국인 포함] 또는 법인 → 청약통장·주택 수 요건 없음"
+      },
+      "ruleNote": null,
+      "extraRequirements": [],
+      "incomeAsset": null
+    },
+    {
       "id": "ah2026000612",
       "pblancNo": "2026000612",
       "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
@@ -3206,6 +1493,79 @@
       "incomeAsset": null
     },
     {
+      "id": "ah2026000619",
+      "pblancNo": "2026000619",
+      "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+      "region": "경기",
+      "regionGroup": "경기",
+      "district": "용인시 처인구 양지읍 양지리 산",
+      "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+      "supplyType": "민영 1순위",
+      "housingRequirement": "1주택 가능",
+      "requiredDeposit": 200,
+      "depositNote": "그 밖의 지역 기준 — 85㎡ 이하 1순위 200만 원 (85㎡ 초과는 배액)",
+      "residenceRequirement": "수도권",
+      "eligibleRegions": [
+        "서울",
+        "경기",
+        "인천"
+      ],
+      "priorityRegions": [
+        "경기"
+      ],
+      "householderOnly": null,
+      "priceLabel": "분양가",
+      "priceMin": 41900,
+      "priceMax": 56200,
+      "priceRange": "4억 1,900만 ~ 5억 6,200만",
+      "units": 5,
+      "applyStart": "2026-12-14",
+      "applyEnd": "2026-12-15",
+      "applyDates": "2026-12-14 ~ 2026-12-15",
+      "announceDate": "2026-12-03",
+      "winnersDate": "2026-12-21",
+      "contractStart": "2027-01-04",
+      "moveIn": "2030.09",
+      "types": [
+        {
+          "label": "59A",
+          "price": 43100
+        },
+        {
+          "label": "59B",
+          "price": 41900
+        },
+        {
+          "label": "69A",
+          "price": 47000
+        },
+        {
+          "label": "84A",
+          "price": 56200
+        }
+      ],
+      "builder": "(주)서희건설",
+      "tel": "☎ 1544-7885",
+      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000619&pblancNo=2026000619&atchmnflSeqNo=2037220&atchmnflSn=7",
+      "category": "apt",
+      "houseManageNo": "2026000619",
+      "houseSecd": null,
+      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
+      "applyPath": "APT 1순위·2순위",
+      "source": "청약홈 · 용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)(2026000619)",
+      "verified": true,
+      "evidence": {
+        "housing": "1순위 추첨 단계에 '무주택세대구성원과 1주택을 소유한 세대에 속한 분' 포함 → 1주택자 응모 가능",
+        "residence": "지역 : 해당지역 거주자(용인시 거주자) → 기타지역 거주자(서울특별시, 인천광역시 및 경기도)"
+      },
+      "ruleNote": null,
+      "extraRequirements": [
+        "추첨 물량의 75%는 무주택 우선"
+      ],
+      "incomeAsset": null
+    },
+    {
       "id": "ah2026000618",
       "pblancNo": "2026000618",
       "name": "의왕역 한신더휴(조합원 취소분)",
@@ -3271,6 +1631,87 @@
       "evidence": {
         "housing": "규제지역(투기과열지구) — 1순위는 무주택세대구성원",
         "residence": "지역 : 해당지역 거주자(의왕시 2년 이상 계속 거주자) → 기타지역 거주자[의왕시 2년 미만 거주자 및 수도권(서울특별시, 인천광역시, 경기도) 거주자] 2단계 일반공급 (20%) 세대의 월평균소득이 전년도 도시근로자"
+      },
+      "ruleNote": null,
+      "extraRequirements": [
+        "추첨 물량의 75%는 무주택 우선"
+      ],
+      "incomeAsset": null
+    },
+    {
+      "id": "ah2026000547",
+      "pblancNo": "2026000547",
+      "name": "서초 롯데캐슬 아트팰리스",
+      "region": "서울",
+      "regionGroup": "서울",
+      "district": "서초구 서초동",
+      "address": "서울특별시 서초구 서초동 1448번지",
+      "supplyType": "민영 1순위",
+      "housingRequirement": "무주택 전용",
+      "requiredDeposit": 300,
+      "depositNote": "서울·부산 기준 — 85㎡ 이하 1순위 300만 원 (85㎡ 초과는 배액)",
+      "residenceRequirement": "수도권",
+      "eligibleRegions": [
+        "서울",
+        "경기",
+        "인천"
+      ],
+      "priorityRegions": [
+        "서울"
+      ],
+      "householderOnly": null,
+      "priceLabel": "분양가",
+      "priceMin": 88350,
+      "priceMax": 117340,
+      "priceRange": "8억 8,350만 ~ 11억 7,340만",
+      "units": 146,
+      "applyStart": "2026-12-14",
+      "applyEnd": "2026-12-17",
+      "applyDates": "2026-12-14 ~ 2026-12-17",
+      "announceDate": "2026-12-03",
+      "winnersDate": "2026-12-23",
+      "contractStart": "2027-01-04",
+      "moveIn": "2027.02",
+      "types": [
+        {
+          "label": "35",
+          "price": 88350
+        },
+        {
+          "label": "37A",
+          "price": 101820
+        },
+        {
+          "label": "37B",
+          "price": 101970
+        },
+        {
+          "label": "37C",
+          "price": 100480
+        },
+        {
+          "label": "39B",
+          "price": 109260
+        },
+        {
+          "label": "46",
+          "price": 117340
+        }
+      ],
+      "builder": "롯데건설(주)",
+      "tel": "☎ 1551-8567",
+      "pdfUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000547&pblancNo=2026000547&atchmnflSeqNo=2043083&atchmnflSn=2",
+      "category": "apt",
+      "houseManageNo": "2026000547",
+      "houseSecd": null,
+      "detailUrl": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+      "applyUrl": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do?se=01&ty=10",
+      "applyPath": "APT 1순위·2순위",
+      "source": "청약홈 · 서초 롯데캐슬 아트팰리스(2026000547)",
+      "verified": true,
+      "evidence": {
+        "housing": "규제지역(투기과열지구) — 1순위는 무주택세대구성원",
+        "residence": "입주자모집공고일 현재 서울특별시에 거주하거나 인천광역시 및 경기도에 거주하는"
       },
       "ruleNote": null,
       "extraRequirements": [
